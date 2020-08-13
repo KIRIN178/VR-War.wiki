@@ -1,8 +1,8 @@
 Welcome to the VR-War wiki!
 
-各勢力設定一覽表
+## 各勢力設定一覽表
 
-***
+
 | First Header  |   Elitism     | Communist State | Cyberpunk     | Poleis        | Islamic State |
 | :---:         | :---:         | :---:           | :---:         | :---:         | :---:         |
 | **組成份子**   | 知識菁英       | 共產黨徒         | 高科技邊緣人    | 古典希臘城邦居民| 伊斯蘭教極端份子 |
@@ -20,7 +20,9 @@ Welcome to the VR-War wiki!
 
 To Sophie [表格語法](https://docs.github.com/en/github/writing-on-github/organizing-information-with-tables)
 
-各勢力設定詳細內容
 
-***
+
+## 各勢力設定詳細內容
+
+
 [[黑色勢力]]
